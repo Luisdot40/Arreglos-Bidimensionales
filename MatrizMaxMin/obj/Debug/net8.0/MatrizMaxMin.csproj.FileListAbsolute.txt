@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\MatrizMaxMin\bin\Debug\net8.0\MatrizMaxMin.exe
+C:\Users\Wander\source\repos\MatrizMaxMin\bin\Debug\net8.0\MatrizMaxMin.deps.json
+C:\Users\Wander\source\repos\MatrizMaxMin\bin\Debug\net8.0\MatrizMaxMin.runtimeconfig.json
+C:\Users\Wander\source\repos\MatrizMaxMin\bin\Debug\net8.0\MatrizMaxMin.dll
+C:\Users\Wander\source\repos\MatrizMaxMin\bin\Debug\net8.0\MatrizMaxMin.pdb
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.AssemblyInfo.cs
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.dll
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\refint\MatrizMaxMin.dll
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.pdb
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\MatrizMaxMin.genruntimeconfig.cache
+C:\Users\Wander\source\repos\MatrizMaxMin\obj\Debug\net8.0\ref\MatrizMaxMin.dll

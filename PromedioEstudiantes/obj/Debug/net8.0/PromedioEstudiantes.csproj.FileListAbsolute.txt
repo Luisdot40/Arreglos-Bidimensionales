@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\PromedioEstudiantes\bin\Debug\net8.0\PromedioEstudiantes.exe
+C:\Users\Wander\source\repos\PromedioEstudiantes\bin\Debug\net8.0\PromedioEstudiantes.deps.json
+C:\Users\Wander\source\repos\PromedioEstudiantes\bin\Debug\net8.0\PromedioEstudiantes.runtimeconfig.json
+C:\Users\Wander\source\repos\PromedioEstudiantes\bin\Debug\net8.0\PromedioEstudiantes.dll
+C:\Users\Wander\source\repos\PromedioEstudiantes\bin\Debug\net8.0\PromedioEstudiantes.pdb
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.AssemblyInfo.cs
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.dll
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\refint\PromedioEstudiantes.dll
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.pdb
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\PromedioEstudiantes.genruntimeconfig.cache
+C:\Users\Wander\source\repos\PromedioEstudiantes\obj\Debug\net8.0\ref\PromedioEstudiantes.dll
